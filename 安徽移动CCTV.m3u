@@ -14,6 +14,8 @@ http://120.210.193.151:8006/120000001003/live/program/_ahbyfh-1_/live/cctv4sd/in
 http://120.210.193.151:8006/120000000058/G_CCTV-4-CQ/index.m3u8
 #EXTINF:-1 tvg-id="CCTV5" tvg-logo="https://live.fanmingming.com/tv/CCTV5.png" group-title="📺央视频道",CCTV-5 体育
 http://120.210.193.151:8006/120000000058/G_CCTV-5-CQ/index.m3u8
+#EXTINF:-1 tvg-id="CCTV5plus" tvg-logo="https://live.fanmingming.com/tv/CCTV5+.png" group-title="📺央视频道",CCTV-5+ 体育赛事
+http://120.210.193.151:8006/120000000058/G_CCTV-5PLUS-CQ/index.m3u8
 #EXTINF:-1 tvg-id="CCTV6" tvg-logo="https://live.fanmingming.com/tv/CCTV6.png" group-title="📺央视频道",CCTV-6 电影
 http://120.210.193.151:8006/120000000058/G_CCTV-6-CQ/index.m3u8
 #EXTINF:-1 tvg-id="CCTV7" tvg-logo="https://live.fanmingming.com/tv/CCTV7.png" group-title="📺央视频道",CCTV-7 国防军事
@@ -40,8 +42,6 @@ http://120.210.193.151:8006/120000000058/G_CCTV-16-CQ/index.m3u8
 http://120.210.193.151:8006/120000000058/G_CCTV-16-4K/index.m3u8
 #EXTINF:-1 tvg-id="CCTV17" tvg-logo="https://live.fanmingming.com/tv/CCTV17.png" group-title="📺央视频道",CCTV-17 农业农村
 http://120.210.193.151:8006/120000000058/G_CCTV-17-HQ/index.m3u8
-#EXTINF:-1 tvg-id="CCTV5plus" tvg-logo="https://live.fanmingming.com/tv/CCTV5+.png" group-title="📺央视频道",CCTV-5+ 体育赛事
-http://120.210.193.151:8006/120000000058/G_CCTV-5PLUS-CQ/index.m3u8
 #EXTINF:-1 tvg-id="CCTV4K" group-title="📺央视频道",CCTV-4K 超高清
 http://120.210.193.151:8006/120000000058/G_CCTV-4K-HD/index.m3u8
 #EXTINF:-1 tvg-id="CGTN" group-title="📺央视频道",CGTN
